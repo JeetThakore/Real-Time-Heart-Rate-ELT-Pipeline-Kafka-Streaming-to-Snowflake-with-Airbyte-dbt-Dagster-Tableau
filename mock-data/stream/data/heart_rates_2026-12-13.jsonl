@@ -17,3 +17,10 @@
 {"user_id": "15835", "heart_rate": "80", "timestamp": "1797149279", "meta": {"activity_id": "20568", "location": {"latitude": "54.19575", "longitude": "167.8763"}}}
 {"user_id": "14966", "heart_rate": "92", "timestamp": "1797149279", "meta": {"activity_id": "20807", "location": {"latitude": "-50.21276", "longitude": "-11.92868"}}}
 {"user_id": "16828", "heart_rate": "82", "timestamp": "1797149279", "meta": {"activity_id": "20373", "location": {"latitude": "51.4043", "longitude": "-163.83222"}}}
+{"user_id": "18557", "heart_rate": "135", "timestamp": "1797149371", "meta": {"activity_id": "20248", "location": {"latitude": "-37.31535", "longitude": "164.60033"}}}
+{"user_id": "16513", "heart_rate": "104", "timestamp": "1797149371", "meta": {"activity_id": "20954", "location": {"latitude": "-19.99173", "longitude": "-14.12556"}}}
+{"user_id": "17249", "heart_rate": "90", "timestamp": "1797149371", "meta": {"activity_id": "20954", "location": {"latitude": "54.28414", "longitude": "-163.03184"}}}
+{"user_id": "10120", "heart_rate": "105", "timestamp": "1797149371", "meta": {"activity_id": "20332", "location": {"latitude": "-24.20854", "longitude": "104.98541"}}}
+{"user_id": "18370", "heart_rate": "143", "timestamp": "1797149371", "meta": {"activity_id": "20658", "location": {"latitude": "-28.17606", "longitude": "-117.30741"}}}
+{"user_id": "16476", "heart_rate": "150", "timestamp": "1797149371", "meta": {"activity_id": "20497", "location": {"latitude": "54.89058", "longitude": "72.85897"}}}
+{"user_id": "19495", "heart_rate": "91", "timestamp": "1797149371", "meta": {"activity_id": "20807", "location": {"latitude": "-2.66554", "longitude": "1.22379"}}}
